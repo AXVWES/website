@@ -1,0 +1,188 @@
+.header{
+  height: 55px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  z-index: 100;
+}
+
+.left-section{
+  width: 150px;
+  display: flex;
+  align-items: center;
+  
+}
+.hamburger-menu{
+  height: 24px;
+  width: auto;
+  margin-left: 24px;
+  margin-right: 24px;
+}
+.youtube-logo{
+  height: 20px;
+  width: auto;
+}
+.middle-section{
+  max-width: 500px;
+  flex: 1;
+  margin-right: 35px;
+  margin-left: 70px;
+  display: flex;
+  align-items: center;
+}
+.search{
+  height: 36px;
+  flex: 1;
+  padding-left: 10px;
+  font-size: 16px;
+  border-radius: 2px;
+  border: 1px solid rgb(202, 202, 202) ;
+  box-shadow: inset 1px 3px 4px rgb(0, 0, 0, 0.01);
+  width: 0;
+}
+.search::placeholder{
+  font-size: 16px;
+}
+.search-icon{
+  height: 24px;
+  margin-top: 2px;
+}
+.search-button{
+  height: 40px;
+  width: 66px;
+  border: 1px;
+  background-color: rgb(246, 246, 246);
+  margin-left: -1px;
+  border-color: rgb(202, 202, 202);
+  border-style: solid;
+}
+.search-button div{
+  position: absolute;
+  background-color: gray;
+  color: white;
+  padding: 6px;
+  border-radius: 3px;
+  font-family: Roboto,Arial;
+  font-size: 14px;
+  bottom: -40px;
+  opacity: 0;
+  transition: opacity 0.2s;
+  pointer-events: none;
+}
+.search-button:hover div{
+  opacity: 0.9;
+}
+
+.voice-button{
+  height: 40px;
+  width: 40px;
+  border-radius: 100%;
+  border: none;
+  background-color: rgb(248, 248, 248);
+  margin-left: 8px;
+} 
+
+.voice-button div{
+  position: absolute;
+  background-color: gray;
+  color: white;
+  padding: 6px;
+  border-radius: 3px;
+  font-family: Roboto,Arial;
+  font-size: 14px;
+  bottom: -40px;
+  opacity: 0;
+  transition: opacity 0.2s;
+  pointer-events: none; 
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.voice-button:hover div{
+  opacity: 0.9;
+}
+
+.voice-icon{
+  height: 24px;
+}
+.voice-button,
+.search-button,
+.upload-div{
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.right-section{
+  width: 182px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 29px;
+  margin-right: 24px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.tooltip{
+  position: absolute;
+  bottom: -44px;
+  font-family: Robot,Arial;
+  font-size: 13px;
+  background-color: gray;
+  color: white;
+  border-radius: 3px;
+  pointer-events: none; 
+  white-space: nowrap;
+  cursor: pointer;
+  padding: 6px 5px;
+  opacity: 0;
+  transition: opacity 0.2s;
+ 
+}
+.tooltip:hover {
+  opacity: 0.9;
+}
+ 
+
+.upload{
+  height: 24px;
+  width: auto;
+}
+
+.youtube-apps{
+  height: 24px;
+  width: auto;
+  margin-left: 5px;
+}
+
+.profile{
+  width: 35px;
+  border-radius: 100%;
+}
+
+.notifications{
+  height: 24px;
+  width: auto;
+}
+
+
+.notifications-count{
+  position: absolute;
+  top: -2px;
+  background-color: rgb(204, 0, 0);
+  color: white;
+  right: -4px;
+  border-radius: 100%;
+  padding: 2px 5px;
+  font-size: 10px;
+}
+
+

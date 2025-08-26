@@ -1,0 +1,16 @@
+img{
+  width: 100%;
+}
+p{
+  margin: 0;
+}
+body{
+  /*this is a comment*/
+  font-family: roboto,Arial;
+  margin: 0;
+  padding-top: 80px;
+  padding-left: 95px;
+  padding-right: 24px;
+  height: 10000px;
+  background-color: rgb(249, 249, 249);
+}
